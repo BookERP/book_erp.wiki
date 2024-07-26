@@ -99,7 +99,7 @@ DB 접근 , c u r d ,
 
 
 
-# DEMO
+# ERD
 ![image](https://github.com/user-attachments/assets/cd72975c-05ba-4146-a63c-065c4e9f7b2b)
 ![image](https://github.com/user-attachments/assets/4d072923-bfb3-4a1b-80f8-6f2a06cd239c)
 ![view erd](https://github.com/user-attachments/assets/c25655bc-7466-4415-9569-4b67ed5d56fd)
