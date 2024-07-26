@@ -100,11 +100,12 @@ DB 접근 , c u r d ,
 
 
 # DEMO
-![img.png](img.png)
-![img_1.png](img_1.png)
-![img_3.png](img_3.png)
-![img_4.png](img_4.png)
-![img_5.png](img_5.png)
+![image](https://github.com/user-attachments/assets/cd72975c-05ba-4146-a63c-065c4e9f7b2b)
+![image](https://github.com/user-attachments/assets/4d072923-bfb3-4a1b-80f8-6f2a06cd239c)
+![view erd](https://github.com/user-attachments/assets/c25655bc-7466-4415-9569-4b67ed5d56fd)
+![dao](https://github.com/user-attachments/assets/21d7c746-7c95-484a-a15c-24f0363321f9)
+
+
 # Q&A 세션 
 
 
